@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "CurrencyAndUnitConverter(v2.0)": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

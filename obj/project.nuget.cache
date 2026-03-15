@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "vyMMdYl9IPY=",
+  "success": true,
+  "projectFilePath": "D:\\konstantin\\CurrencyAndUnitConverter(v2.0)\\CurrencyAndUnitConverter(v2.0).csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\user\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.21.0\\microsoft.visualstudio.azure.containers.tools.targets.1.21.0.nupkg.sha512"
+  ],
+  "logs": []
+}
